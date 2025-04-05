@@ -1,7 +1,7 @@
 ## Influencer,blogger y creador digital!!
 ### Soy Jovani Camacho Frías, mejor conocido como Gieovanny Frías, nació el 10 de septiembre de 1996 en México y forma parte de las celebridades de internet de distintas plataformas digitales.
 
-### Es conocido por ser creador de contenido de origen mexicano en diferentes plataformas digitales que logro el exito al inicio 2024 que produce y distribuye contenido original como blogs, redes sociales, podcasts y etc. Las categoría más comun de Gieovanny Frias son viajes y hacer streamer en su canal Twitch,Kick,Bigo live, Facebook Gaming y etc.Por otra parte tambien hace contenido variado en You Tube y Tik Tok.
+### Es conocido por ser creador de contenido de origen mexicano en diferentes plataformas digitales que logro el exito al inicio 2024 que produce y distribuye contenido original como blogs, redes sociales, podcasts y etc. Las categoría más comun de Gieovanny Frias son viajes y hacer streamer en su canal Twitch y Kick.Por otra parte tambien hace contenido variado en You Tube y Tik Tok.
 
 ![Gieovanny Frias](https://lh3.googleusercontent.com/d/1jxlx21RTry5f_VCfzbWG8cspt_rJD01e=w1000)
 ## Vida personal
