@@ -1,12 +1,22 @@
 ## Youtuber|Influencer|Streamer y creador digital!!
-### Soy Jovani Camacho Frías, mejor conocido como Gieovanny Frías, nació el 10 de septiembre de 1996 en México y forma parte de las celebridades de internet de distintas plataformas digitales,es un youtuber,streamer y celebridad de internet mexicano.
+### Soy Jovani Camacho Frías, mejor conocido como Gieovanny Frías, nació el 10 de septiembre de 1996 en México, es un youtuber, streamer y celebridad de internet mexicano.
 
-### Es conocido por ser creador de contenido de origen mexicano en diferentes plataformas digitales que logro el exito al inicio 2024 que produce y distribuye contenido original. Las categoría más común de Gieovanny Frias son viajes y hacer streamer en su canal Twitch y Kick.Por otra parte también hace contenido variado en You Tube y Tik Tok.
+### Es conocido por ser creador de contenido de origen mexicano en diferentes plataformas digitales que logro el exito al inicio 2024 que produce y distribuye contenido original.
+
+### Nombre completo: Jovani Camacho Frías
+
+### Nacimiento: 10 de septiembre de 1996 (edad 28 años),Ciudad de México,México
+
+### Ocupación: Youtuber; Streamer; Celebridad de Internet
+
+### Estatura :175 m
+
+### Años activo: 2023-presente
 
 ![Gieovanny Frias](https://lh3.googleusercontent.com/d/1jxlx21RTry5f_VCfzbWG8cspt_rJD01e=w1000)
 ## Vida personal
 
-### Nos indica que todo mundo quiere saber su vida cotidiana que sea publico de como o con quien se relaciona de modo privado por lo tanto nos menciona que ningún modo nos va a revelar con quien se relaciona ya que nos indica por cuestiones de privacidad personal de la persona(amigos,compañeros y familiares) que no son reconocida como figuras publicas que quieren mantener su privacidad por cuestiones de la inseguridad.
+### Nos indica que todo mundo quiere saber su vida cotidiana que sea público de cómo o con quien se relaciona de modo privado por lo tanto nos menciona que ningún modo nos va a revelar con quien se relaciona ya que nos indica por cuestiones de privacidad personal de la persona (amigos,compañeros y familiares) que no son reconocida como figuras publicas que quieren mantener su privacidad por cuestiones de la inseguridad.
 ## Enlaces externos
 * ### Pagina oficial de [Gieovanny Frias](https://www.gieovannyfrias.com)
 * ### Gieovanny Frias [Facebook](https://www.facebook.com/gieovannyfriass)
