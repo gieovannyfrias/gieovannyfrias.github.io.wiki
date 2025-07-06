@@ -19,7 +19,7 @@
 ### Nos indica que todo mundo quiere saber su vida cotidiana que sea público de cómo o con quien se relaciona de modo privado por lo tanto nos menciona que ningún modo nos va a revelar con quien se relaciona ya que nos indica por cuestiones de privacidad personal de la persona (amigos,compañeros y familiares) que no son reconocida como figuras publicas que quieren mantener su privacidad por cuestiones de la inseguridad.
 ## Enlaces externos
 * ### Pagina oficial de [Gieovanny Frias](https://www.gieovannyfrias.com)
-* ### Gieovanny Frias [Facebook](https://www.facebook.com/gieovannyfriass)
+* ### Gieovanny Frias [Facebook](https://www.facebook.com/gieovannyfrias)
 * ### Gieovanny Frias [Instagram](https://www.instagram.com/gieovannyfrias/)
 * ### Gieovanny Frias [X](https://x.com/gieovannyfrias)
 * ### GieovannyFrias [You Tube](https://www.youtube.com/@gieovannyfrias)
