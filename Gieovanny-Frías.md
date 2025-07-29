@@ -1,5 +1,5 @@
-## Youtuber|Influencer|Streamer y creador digital!!
-### Soy Jovani Camacho Frías, mejor conocido como Gieovanny Frías, nació el 10 de septiembre de 1996 en México, es un youtuber, streamer y celebridad de internet mexicano.
+## Youtuber, influencer, streamer y celebridad de internet.
+### Gieovanny Frías, nació el 10 de septiembre de 1996 en México, es un youtuber, streamer y celebridad de internet mexicano.
 
 ### Es conocido por ser creador de contenido de origen mexicano en diferentes plataformas digitales que logro el exito al inicio 2024 que produce y distribuye contenido original.
 
