@@ -7,9 +7,9 @@
 
 ### Nacimiento: 10 de septiembre de 1996 (edad 28 años),Ciudad de México,México
 
-### Ocupación: Youtuber; Streamer; Celebridad de Internet
+### Ocupación: Youtuber, Streamer y Celebridad de Internet
 
-### Estatura :175 m
+### Estatura :170 m
 
 ### Años activo: 2023-presente
 
