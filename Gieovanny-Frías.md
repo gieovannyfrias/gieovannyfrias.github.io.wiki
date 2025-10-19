@@ -5,7 +5,7 @@
 
 ### Nombre completo: Jovani Camacho Frías
 
-### Nacimiento: 10 de septiembre de 1996 (edad 28 años), Ciudad de México, México
+### Nacimiento: 10 de septiembre de 1996, Ciudad de México, México
 
 ### Ocupación: Youtuber, Influencer, Streamer, Bloguero o creador digital, Artista, Modelo y Celebridad de Internet
 
