@@ -1,4 +1,4 @@
-## Youtuber, influencer, streamer, artista musical, modelo y celebridad de internet.
+## Youtuber, influencer, streamer, bloguero o creador digital, artista musical, modelo y celebridad de internet.
 ### Gieovanny Frías, nació el 10 de septiembre de 1996 en México, es un youtuber, streamer, artista, modelo y celebridad de internet mexicano.
 
 ### Es conocido por ser creador de contenido de origen mexicano en diferentes plataformas digitales que logro el éxito al inicio 2023 que produce y distribuye contenido original.
